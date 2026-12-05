@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="lumora" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#bd73ff"/>
+      <stop offset="1" stop-color="#586bff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#11111b"/>
+  <path d="M18 16v22c0 9 5 14 14 14s14-5 14-14V16h-9v21c0 4-2 6-5 6s-5-2-5-6V16h-9Z" fill="url(#lumora)"/>
+  <circle cx="47" cy="18" r="5" fill="#00d9ff"/>
+</svg>

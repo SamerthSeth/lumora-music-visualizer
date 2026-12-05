@@ -1,0 +1,6 @@
+* text=auto
+*.icns binary
+*.ico binary
+*.png binary
+*.msi binary
+*.exe binary
